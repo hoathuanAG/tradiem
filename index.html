@@ -407,7 +407,8 @@ async function vePdf() {
   $('p-truoc').disabled = pdf.het || pdf.i === 0; $('p-sau').disabled = pdf.het || pdf.i === n - 1;
   const w = document.createElement('div'); w.className = 'trang';
   for (const t of pdf.het ? Array.from({ length:n }, (_, j) => pdf.dau + j) : [pdf.dau + pdf.i]) {
-    const pg = await doc.getPage(t), vp = pg.getViewport({ scale:pdf.z }), c = document.createElement('canvas'); c.width = vp.width; c.height = vp.height;
+    // Vẽ dày điểm ảnh hơn kích thước hiển thị (ít nhất gấp đôi) để chữ nét trên màn hình phóng 125%, 150% và điện thoại
+    const pg = await doc.getPage(t), net = Math.min(Math.max(window.devicePixelRatio || 1, 2), 4 / pdf.z), vp = pg.getViewport({ scale:pdf.z * net }), c = document.createElement('canvas'); c.width = vp.width; c.height = vp.height; c.style.width = Math.round(vp.width / net) + 'px';
     if (pdf.z > 1.5) c.style.maxWidth = 'none';
     await pg.render({ canvasContext:c.getContext('2d'), viewport:vp }).promise; w.append(c);
   }
