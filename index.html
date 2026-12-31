@@ -157,6 +157,19 @@ dialog form{display:grid;gap:16px;margin-top:14px}
 @media(max-width:560px){.moi-thu{grid-template-columns:auto minmax(0,1fr);padding:14px}.moi-thu .hang{grid-column:1/-1}.moi-thu .hang button{flex:1}.san{height:min(64dvh,600px)}}
 @media(prefers-reduced-motion:reduce){#d-thu *{animation:none!important;transition:none!important}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+/* thống kê */
+.t-nut{display:flex;gap:8px;align-items:end}.t-nut button{padding:11px 10px;flex:1;white-space:nowrap}
+.tk>h2{margin-top:30px}.tk .so-do{margin:16px 0 6px;gap:18px 34px}.tk section{margin-top:34px;border-top:1px solid var(--ke);padding-top:20px;min-width:0}.tk h4{font:600 1.12rem/1.3 var(--so);color:var(--muc);margin:18px 0 8px}
+.tk-dau{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:10px}.tk-dau .hang{gap:0}.tk-dau .hang button{padding:7px 12px;font-size:.88rem;font-weight:500;border-radius:0;margin-left:-1.5px}.tk-dau .hang button[aria-pressed=true]{background:var(--muc);color:#fff}
+.tk svg{display:block;width:100%;height:auto}.tk svg .tr{font:400 14px var(--than);fill:var(--phu)}.tk svg .so{font:600 15px var(--than);fill:var(--muc)}
+.dat{fill:var(--muc);background:var(--muc)}.yeu{fill:var(--but);background:var(--but)}.cot[tabindex]{cursor:pointer}.cot:hover>rect{fill:var(--nen2)}.cot:focus-visible{outline:none}.cot:focus-visible>rect,.cot.chon2>rect{fill:#fff1bf}
+.tk-doi{display:grid;grid-template-columns:1fr 1fr;gap:0 48px}.tk td small{display:block;color:var(--phu);font-size:.8rem}.ti2{width:42%}.ti2 div{height:14px;background:var(--nen2)}.ti2 i{display:block;height:100%}
+.tk-cau{list-style:none;margin:0;padding:0}.tk-cau li{border-bottom:1px solid var(--ke)}.dong-cau{width:100%;border:0;border-radius:0;display:grid;grid-template-columns:minmax(0,1fr) 84px 72px;gap:12px;align-items:center;text-align:left;padding:9px 4px;font-weight:500;font-size:.94rem;line-height:1.35;color:var(--chu)}.dong-cau small{display:block;font-size:.78rem;font-weight:400;color:var(--phu);margin-top:2px}.dong-cau .th{height:12px;background:var(--nen2)}.dong-cau:hover .th{background:#fff}.dong-cau .th i{display:block;height:100%}.dong-cau .tl{text-align:right;font-variant-numeric:tabular-nums}.dong-cau .tl{white-space:nowrap}.dong-cau .tl b{color:var(--muc)}
+.tk-tron{margin:0 0 4px;font-size:.92rem}
+.tk-ct{border:1.5px solid var(--muc);background:#fffbe6;padding:14px 18px;margin:12px 0}.tk-ct p{margin:.2em 0 .4em}.tk-ct ul{margin:8px 0 0;padding:0;list-style:none;columns:3 210px;column-gap:28px}.tk-ct li{break-inside:avoid;padding:2px 0}.tk-ct small{color:var(--phu)}
+.tk-luoi{display:grid;grid-template-columns:78px minmax(0,1fr);gap:12px;align-items:start;margin:10px 0;font-size:.86rem;color:var(--phu)}.tk-luoi>div{display:grid;grid-template-columns:repeat(auto-fill,minmax(48px,1fr));gap:3px}.tk-luoi button{padding:5px 2px;border:1px solid var(--ke);border-radius:2px;font-size:.78rem;font-weight:400;line-height:1.3}.tk-luoi button b{display:block;font-size:.88rem}.tk-luoi button:hover{outline:2px solid var(--muc)}
+@media(max-width:860px){.tk-doi{grid-template-columns:minmax(0,1fr)}.t-nut{grid-column:span 12}.tk-luoi{grid-template-columns:minmax(0,1fr);gap:4px}.tk-luoi br{display:none}.dong-cau{grid-template-columns:minmax(0,1fr) 56px 66px}.tk-doi td:first-child{white-space:normal}.tk td.ti2{width:30%}.tk svg .tr{font-size:12px}.tk svg .so{font-size:13px}}
+@media print{.gv>.hs,.the,.gv>.bao{display:none!important}.tk section{break-inside:avoid;margin-top:18px;padding-top:12px}.tk>section:last-child{break-inside:auto;break-before:page;border:0;margin:0;padding:0}.tk-doi td:first-child{min-width:105px}.tk td.ti2{width:30%}.tk-ct{display:none}.tk .kd{display:none}.tk h4{break-after:avoid}.tk-luoi{break-inside:avoid}.tk-cau li{break-inside:avoid}.tk-doi{display:grid;grid-template-columns:1fr 1fr;gap:0 28px}.dong-cau{grid-template-columns:minmax(0,1fr) 50px 64px}.dong-cau,.tk-luoi>div{break-inside:avoid}.tk>h2{margin-top:0}.gv{padding:0}}
 #phieu-ma{display:none}
 @media print{body.in-phieu>*{display:none!important}body.in-phieu>#phieu-ma{display:grid!important;grid-template-columns:1fr 1fr}#phieu-ma div{border:1px dashed #777;padding:12px 14px;display:flex;flex-direction:column;gap:3px;break-inside:avoid;font-size:11pt}#phieu-ma b{font:600 14pt var(--so)}#phieu-ma strong{font-size:15pt;letter-spacing:.06em}@page{size:A4;margin:16mm}.dau,.cuoi,.cac-ki,.bai,.kd,#bao-nhanh{display:none!important}body{font-size:11.5pt}.kq{padding:0}.khung{width:100%}.nx{grid-template-columns:1fr 1fr}
 .ky{display:grid;grid-template-columns:1fr 1fr;margin-top:30px;text-align:center}.ky p{margin:0 auto}.dau-in{display:block!important}*{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
@@ -540,7 +553,7 @@ function veXemThu() {
 }
 function moThu() {
   const d = $('d-thu'), o = duLieuThu();
-  $('thu-anh').alt = `Thư khen gửi ${o.ten}, lớp ${o.lop}, đạt ${soGon(o.diem)} điểm ${o.ki.toLowerCase()} môn ${o.mon}`; $('thu-anh').removeAttribute('src');
+  $('thu-anh').alt = `Thư khen gửi ${o.ten}, lớp ${o.lop}, đạt ${soGon(o.diem)} điểm ${o.ki.replace(/^K/, 'k')} môn ${o.mon}`; $('thu-anh').removeAttribute('src');
   $('phong-ten').textContent = 'Gửi ' + o.ten; d.dataset.mo = '0'; $('phong').disabled = false; d.showModal(); $('phong').focus();
   veXemThu().catch(e => { console.error(e); bao('Chưa tạo được thư khen. Em thử lại nhé.', true); });
 }
@@ -620,7 +633,7 @@ $('f-gv').addEventListener('submit', async e => {
   $('mk-gv').value = ''; $('d-gv').close(); hs = null; hien('gv'); veGV(); scrollTo(0, 0);
 });
 async function luuNhap() { gv.dl.luc = Date.now(); gv.chuaCongBo = true; try { localStorage.setItem(NHAP, JSON.stringify({ salt:gv.salt, goi:await dongGoi(gv.khoa, gv.dl) })); return true; } catch { bao('Trình duyệt không cho lưu bản nháp. Hãy tạo tệp công bố trước khi đóng trang.', true); return false; } }
-const THE = { diem:'Nhập điểm', ds:'Danh sách và thống kê', pdf:'Bài chấm PDF', cb:'Công bố và mật khẩu' };
+const THE = { diem:'Nhập điểm', tk:'Thống kê', ds:'Danh sách và mật khẩu', pdf:'Bài chấm PDF', cb:'Công bố và mật khẩu' };
 function veGV(chon = {}) {
   const cu = docLS(CU);
   $('v-gv').innerHTML = `<div class="hs"><div><h1>Quản lý điểm</h1><p>Dữ liệu lưu lần cuối ${ngayGio(gv.dl.luc)}</p></div><button type="button" id="gv-thoat">Đăng xuất</button></div>
@@ -630,7 +643,7 @@ function veGV(chon = {}) {
   $('gv-thoat').onclick = thoatGV;
   $('v-gv').querySelectorAll('[data-the]').forEach(b => b.onclick = () => { gv.the = b.dataset.the; veGV(); });
   if (cu) $('lay-cu').onclick = async () => { Object.assign(gv.dl.diem, locDiem(cu)); if (await luuNhap()) { localStorage.removeItem(CU); bao('Đã chuyển điểm cũ vào bản nháp.'); } veGV(); };
-  ({ diem:theDiem, ds:theDS, pdf:thePdf, cb:theCB })[gv.the](chon);
+  ({ diem:theDiem, tk:theTK, ds:theDS, pdf:thePdf, cb:theCB })[gv.the](chon);
 }
 function thoatGV() { gv = null; $('v-gv').innerHTML = ''; veDau(); }
 // Chỉ nhận bản ghi đúng dạng "lớp|tên|kì" của học sinh có thật và điểm hợp lệ
@@ -670,6 +683,106 @@ function theDS(chon = {}) {
     document.body.append(p); document.body.classList.add('in-phieu'); print(); document.body.classList.remove('in-phieu'); p.remove();
   };
 }
+/* ===== 7b. THỐNG KÊ ===== */
+// Số câu từng phần, theo thứ tự phần I, II, III; y = số ý trong mỗi câu Đúng/Sai
+const CAU_DE = { '6':[[20], [2, 4], [3]], '9':[[20], [2, 4], [3]], '10':[[18], [4, 4], [6]] };
+// Các mã đề là một bộ câu hỏi đảo thứ tự thì khai báo ở đây để gộp thống kê. Mỗi câu gốc có tên ngắn; mỗi mã đề ghi lần lượt câu 1, 2, 3… ứng với câu gốc số mấy.
+const BO_DE = {
+  '10|CK1': {
+    ten: [
+      ['Hợp lực hai lực vuông góc 6 N và 8 N', 'Dụng cụ không cần khi đo g', 'Công nghệ hạt nhân của CMCN 4.0', 'Biển cảnh báo chất ăn mòn', 'Biểu thức định luật III Newton', 'Đại lượng đặc trưng cho quán tính', 'Quỹ đạo vật ném ngang', 'Chiều của lực ma sát nghỉ', 'Rơi tự do là chuyển động gì', 'Công thức lực ma sát trượt', 'Công thức vận tốc trung bình', 'Thiết bị ứng dụng nhiệt học', 'Tính hợp lực F = m.a', 'Công thức v = v₀ + a.t', 'Công thức tốc độ chạm đất √(2gh)', 'Phép đo trực tiếp', 'Quãng đường hãm phanh', 'Tính chất không phải của tốc độ'],
+      ['Xe khách: thắt dây an toàn', 'Xe khách: phanh gấp, người ngả về sau', 'Xe khách: rẽ phải, người nghiêng trái', 'Xe khách: tăng tốc, người chúi trước', 'Đồ thị d – t: đi được 67,5 km sau 1 h 45 min', 'Đồ thị d – t: vận tốc 45 km/h', 'Đồ thị d – t: vật nhanh dần đều', 'Đồ thị d – t: đi theo chiều dương', 'Quả cầu: kéo thêm 3 N thì T = 8 N', 'Quả cầu: P và T cân bằng', 'Quả cầu: T thẳng đứng, hướng lên', 'Quả cầu: trọng lượng 50 N', 'Bóng đèn: T cân bằng với P', 'Bóng đèn: lực căng 50 N', 'Bóng đèn: dây bị đứt', 'Bóng đèn: trọng lượng 5 N'],
+      ['Tốc độ tên lửa sau 5 s', 'Tốc độ chạm đất khi rơi từ 80 m', 'Hợp lực khi chuyển động thẳng đều', 'Độ lớn lực ma sát nghỉ', 'Gia tốc của đoàn tàu', 'Gia tốc a = F/m']
+    ],
+    ma: {
+      'φ': [[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18], ['1a', '1b', '1c', '1d', '2a', '2b', '2c', '2d', '3a', '3b', '3c', '3d', '4a', '4b', '4c', '4d'], [1, 2, 3, 4, 5, 6]],
+      'ψ': [[7, 1, 6, 3, 10, 14, 17, 8, 4, 18, 5, 11, 16, 15, 9, 12, 13, 2], ['4d', '4c', '4a', '4b', '1d', '1c', '1b', '1a', '2c', '2b', '2d', '2a', '3a', '3d', '3b', '3c'], [3, 6, 4, 1, 2, 5]],
+      'ϒ': [[11, 12, 15, 5, 18, 8, 16, 17, 7, 10, 4, 13, 14, 1, 6, 9, 2, 3], ['4c', '4a', '4d', '4b', '2b', '2a', '2d', '2c', '1a', '1d', '1b', '1c', '3d', '3c', '3b', '3a'], [3, 6, 2, 5, 4, 1]],
+      'θ': [[17, 11, 12, 13, 10, 14, 1, 6, 9, 16, 18, 8, 7, 2, 4, 3, 15, 5], ['2a', '2d', '2c', '2b', '3b', '3c', '3d', '3a', '1a', '1d', '1c', '1b', '4a', '4c', '4b', '4d'], [3, 1, 4, 5, 2, 6]]
+    }
+  }
+};
+const TEN_P = ['Phần I', 'Phần II', 'Phần III'], CHU_Y = 'abcdefgh';
+const dsCau = (k, p) => { const [n, y] = CAU_DE[k][p]; return Array.from({ length:n * (y || 1) }, (_, i) => y ? `${Math.floor(i / y) + 1}${CHU_Y[i % y]}` : String(i + 1)); };
+// Đọc mục "Câu cần xem lại", ví dụ "Phần I: câu 1, 8; Phần II: ý 1a, 1d; Phần III: câu 1 (0,25/0,75)". Trả về null nếu không đọc được mà bài vẫn mất điểm
+function docCauSai(r, k) {
+  const ra = [{}, {}, {}], s = String(r.wrong || '').normalize('NFC');
+  const m = [...s.matchAll(/(?:Phần|P\.)\s*(III|II|I)(?![IVX])/gi)];
+  m.forEach((x, i) => { const p = x[1].length - 1, doan = s.slice(x.index + x[0].length, m[i + 1]?.index); for (const c of doan.matchAll(/(\d+)\s*([a-h])?(?![\d,]*\s*điểm)(?:\s*\(\s*([\d,.]+)\s*\/\s*([\d,.]+)\s*\))?/gi)) { const f = v => +v.replace(',', '.'); ra[p][c[1] + (c[2] || '').toLowerCase()] = c[4] && f(c[4]) ? 1 - f(c[3]) / f(c[4]) : 1; } });
+  const de = MON[k].de, co = p => Object.keys(ra[p]).length;
+  return de.every((d, p) => (r[d.ma] < d.max - 1e-6) === co(p) > 0) ? ra : null;
+}
+// Gom kết quả theo câu. gop = true khi các mã đề đã khai báo trong BO_DE
+function thongKeCau(bai, k, ki) {
+  const bo = BO_DE[`${k}|${ki}`], gop = !!bo && bai.every(b => bo.ma[b.r.code]), cau = {}, bo_qua = [];
+  for (const b of bai) {
+    const sai = docCauSai(b.r, k); if (!sai) { bo_qua.push(b); continue; }
+    for (let p = 0; p < 3; p++) dsCau(k, p).forEach((c, i) => {
+      const goc = gop ? (p === 1 ? String(bo.ma[b.r.code][p][i]) : String(bo.ma[b.r.code][p][i])) : c, id = `${gop ? '' : b.r.code + '|'}${p}|${goc}`;
+      const vt = p === 1 ? dsCau(k, 1).indexOf(goc) : goc - 1, x = cau[id] ||= { id, p, goc, ma:gop ? '' : b.r.code, ten:gop ? bo.ten[p][vt] : '', stt:p * 1000 + vt, n:0, mat:0, sai:[], o:{} };
+      x.n++; x.o[b.r.code] = c; if (sai[p][c]) { x.mat += sai[p][c]; x.sai.push({ ...b, phan:sai[p][c] }); }
+    });
+  }
+  return { gop, bo_qua, cau:Object.values(cau).map(x => ({ ...x, tl:1 - x.sai.length / x.n })) };
+}
+const tb = a => a.reduce((x, y) => x + y, 0) / a.length;
+const phanTram = x => { const v = x * 100; return (v > 0 && v < 1 || v > 99 && v < 100 ? v.toFixed(1).replace('.', ',') : Math.round(v)) + '%'; };
+const tenCau = x => x.ten || `${TEN_P[x.p]}, ${x.p === 1 ? 'ý' : 'câu'} ${x.goc}`;
+const viTri = x => x.ten ? `${TEN_P[x.p]}. ${Object.entries(x.o).sort().map(([m, c]) => `mã ${m}: ${c}`).join(', ')}` : x.ma ? `Mã đề ${x.ma}` : '';
+function phoDiem(ds, buoc) {
+  const cot = []; for (let a = 0; a < 10 - 1e-9; a += buoc) cot.push({ a, b:a + buoc, ds:[] }); cot.push({ a:10, b:10, ds:[] });
+  for (const x of ds) cot[Math.min(Math.floor(x.r.total / buoc + 1e-9), cot.length - 1)].ds.push(x);
+  const dau = Math.max(0, Math.min(cot.findIndex(c => c.ds.length), Math.floor(4 / buoc))), v = cot.slice(dau), W = innerWidth < 600 ? 380 : 900, H = W < 400 ? 260 : 330, T = 34, B = 46, L = W < 400 ? 28 : 40, w = (W - L - 8) / v.length, mx = Math.max(...v.map(c => c.ds.length));
+  const nac = [1, 2, 5, 10, 20, 50, 100].find(n => mx / n <= 5) || 200, dinh = Math.ceil(mx / nac) * nac, y = n => H - B - n / dinh * (H - B - T), ten = c => c.a === 10 ? '10' : buoc === .25 ? soGon(c.a) : `${soGon(c.a)} đến dưới ${soGon(c.b)}`;
+  let s = ''; for (let n = 0; n <= dinh; n += nac) s += `<path d="M${L} ${y(n)}H${W - 8}" stroke="${n ? '#dfe4ec' : '#16294a'}" stroke-width="${n ? 1 : 1.5}"/><text x="${L - 8}" y="${y(n) + 5}" text-anchor="end" class="tr">${n}</text>`;
+  const thua = Math.ceil(v.length / (innerWidth < 600 ? 7 : 26));
+  v.forEach((c, i) => {
+    const x = L + i * w, n = c.ds.length, yy = y(n), r = Math.min(3, w / 4);
+    s += `<g class="cot" data-cot="${dau + i}" ${n ? `tabindex="0" role="button" aria-label="${ten(c)} điểm: ${n} em"` : ''}><rect x="${x}" y="${T - 20}" width="${w}" height="${H - B - T + 20}" fill="transparent"/>${n ? `<path d="M${x + w * .1} ${y(0)}V${yy + r}q0 -${r} ${r} -${r}H${x + w * .9 - r}q${r} 0 ${r} ${r}V${y(0)}z" class="${c.a >= 5 ? 'dat' : 'yeu'}"/><text x="${x + w / 2}" y="${yy - 7}" text-anchor="middle" class="so">${n}</text>` : ''}</g>`;
+    if (c.a === 10 || (i % thua === 0 && (v.length - 1 - i) >= thua)) s += buoc === .25 || c.a === 10 ? `<text x="${x + w / 2}" y="${H - B + 20}" text-anchor="middle" class="tr">${soGon(c.a)}</text>` : `<text x="${x}" y="${H - B + 20}" text-anchor="${i ? 'middle' : 'start'}" class="tr">${soGon(c.a)}</text>`;
+  });
+  return { cot, ten, svg:`<svg viewBox="0 0 ${W} ${H}" role="group" aria-label="Phổ điểm">${s}<text x="${(L + W) / 2}" y="${H - 6}" text-anchor="middle" class="tr">Điểm</text><text x="${L}" y="14" class="tr">Số học sinh</text></svg>` };
+}
+const tk = { pham:'', ki:'CK1', ma:'', buoc:.5, phan:'' };
+function theTK() {
+  const co = {}; for (const [k, r] of Object.entries(gv.dl.diem)) { const [l, t, i] = k.split('|'); if (r && gv.dl.lop[l]) ((co[l] ||= {})[i] ||= []).push({ l, t, r }); }
+  const lops = Object.keys(gv.dl.lop).filter(l => co[l]), khois = [...new Set(lops.map(khoiCua))];
+  if (!lops.length) { $('gv-nd').innerHTML = '<div class="trong"><p>Chưa có điểm nào để thống kê. Thầy nhập điểm trước.</p></div>'; return; }
+  const pv = [...khois.filter(k => lops.filter(l => khoiCua(l) === k).length > 1).map(k => ['k' + k, `Cả khối ${k} (${MON[k].ten})`]), ...lops.map(l => [l, `Lớp ${l}`])];
+  if (!pv.some(x => x[0] === tk.pham)) tk.pham = pv[0][0];
+  const trong = tk.pham[0] === 'k' ? lops.filter(l => khoiCua(l) === tk.pham.slice(1)) : [tk.pham], k = khoiCua(trong[0]), kis = CAC_KI.filter(x => trong.some(l => co[l][x.id]));
+  if (!kis.some(x => x.id === tk.ki)) tk.ki = kis.at(-1).id;
+  const tat = trong.flatMap(l => co[l][tk.ki] || []), mas = [...new Set(tat.map(x => x.r.code).filter(Boolean))].sort(); if (!mas.includes(tk.ma)) tk.ma = '';
+  const ds = tat.filter(x => !tk.ma || x.r.code === tk.ma), d = ds.map(x => x.r.total).sort((a, b) => a - b), n = d.length, m = tb(d), de = MON[k].de, siSo = trong.reduce((s, l) => s + gv.dl.lop[l].length, 0);
+  const tv = n % 2 ? d[(n - 1) / 2] : (d[n / 2 - 1] + d[n / 2]) / 2, dl = Math.sqrt(tb(d.map(x => (x - m) ** 2))), tuDiem = v => d.filter(x => x >= v - 1e-9).length;
+  const kqc = thongKeCau(ds, k, tk.ki), pho = phoDiem(ds, tk.buoc), loc = kqc.cau.filter(c => tk.phan === '' || c.p === +tk.phan);
+  const kho = [...loc].filter(c => c.sai.length).sort((a, b) => a.tl - b.tl || b.n - a.n || a.stt - b.stt), de2 = [...loc].sort((a, b) => b.tl - a.tl || b.n - a.n || a.stt - b.stt), tron = de2.filter(c => !c.sai.length);
+  const dongCau = (c, sai) => { const v = sai ? 1 - c.tl : c.tl; return `<li><button type="button" class="dong-cau" data-cau="${esc(c.id)}"><span class="tc">${esc(tenCau(c))}<small>${esc(viTri(c))}</small></span><span class="th"><i class="${sai ? 'yeu' : 'dat'}" style="width:${v * 100}%"></i></span><span class="tl"><b>${phanTram(v)}</b><small>${sai ? c.sai.length : c.n - c.sai.length}/${c.n} em</small></span></button></li>`; };
+  const loai = [['Xuất sắc', 'từ 9', 9, 11], ['Giỏi', '8 đến dưới 9', 8, 9], ['Khá', '6,5 đến dưới 8', 6.5, 8], ['Đạt', '5 đến dưới 6,5', 5, 6.5], ['Chưa đạt', 'dưới 5', -1, 5]].map(([t, g, a, b]) => ({ t, g, ds:ds.filter(x => x.r.total >= a && x.r.total < b) }));
+  const chon = (id, nhan, o, v) => `<div class="c3"><label for="${id}">${nhan}</label><select id="${id}">${tuyChon(o, v)}</select></div>`;
+  const tieuDe = `${pv.find(x => x[0] === tk.pham)[1]}, ${kiCua(tk.ki).ten.replace(/^K/, 'k')}${tk.ma ? ', mã đề ' + tk.ma : ''}`;
+  $('gv-nd').innerHTML = `<div class="luoi kd">${chon('t-pv', 'Khối, lớp', pv, tk.pham)}${chon('t-ki', 'Lần kiểm tra', kis.map(x => [x.id, x.ten]), tk.ki)}${chon('t-ma', 'Mã đề', [['', 'Tất cả mã đề'], ...mas.map(x => [x, 'Mã đề ' + x])], tk.ma)}<div class="c3 t-nut"><button type="button" id="t-in">In báo cáo</button><button type="button" id="t-csv">Tải bảng Excel</button></div></div>
+  <div class="tk" id="tk-bc"><h2>${esc(tieuDe)}</h2>
+  <dl class="so-do">${[['Số bài có điểm', tk.ma ? n : `${n}/${siSo}`], ['Trung bình', so(m, 2)], ['Trung vị', so(tv, 2)], ['Độ lệch chuẩn', so(dl, 2)], ['Cao nhất', so(d[n - 1])], ['Thấp nhất', so(d[0])], ['Từ 5 trở lên', phanTram(tuDiem(5) / n)], ['Từ 8 trở lên', phanTram(tuDiem(8) / n)]].map(([a, b]) => `<div><dt>${a}</dt><dd>${b}</dd></div>`).join('')}</dl>
+  <section><div class="tk-dau"><h3>Phổ điểm</h3><div class="hang kd" role="group" aria-label="Độ rộng mỗi cột">${[[.25, '0,25 điểm'], [.5, '0,5 điểm'], [1, '1 điểm']].map(([v, t]) => `<button type="button" data-buoc="${v}" aria-pressed="${v === tk.buoc}">${t}</button>`).join('')}</div></div>${pho.svg}<p class="ghi kd">Bấm vào một cột để xem tên học sinh.${d[0] < 5 ? ' Cột đỏ là điểm dưới 5.' : ''}</p><div class="tk-ct" id="ct-pho" role="status" hidden></div></section>
+  <div class="tk-doi"><section><h3>Xếp mức</h3><table class="b"><tbody>${loai.map(x => `<tr><td>${x.t}<small>${x.g}</small></td><td class="ti2"><div><i class="${x.t === 'Chưa đạt' ? 'yeu' : 'dat'}" style="width:${x.ds.length / n * 100}%"></i></div></td><td class="p d">${x.ds.length}</td><td class="p">${phanTram(x.ds.length / n)}</td></tr>`).join('')}</tbody></table></section>
+  <section><h3>Tỉ lệ đạt từng phần</h3><table class="b"><tbody>${de.map(p => { const v = tb(ds.map(x => x.r[p.ma])); return `<tr><td>${p.ten}<small>${p.dang}</small></td><td class="ti2"><div><i class="dat" style="width:${v / p.max * 100}%"></i></div></td><td class="p d">${phanTram(v / p.max)}</td><td class="p">${so(v, 2)}/${so(p.max)}</td></tr>`; }).join('')}</tbody></table></section></div>
+  ${trong.length > 1 ? `<section><h3>So sánh các lớp</h3><div class="cuon"><table class="b"><thead><tr><th>Lớp</th><th class="p">Số bài</th><th class="p">Trung bình</th><th class="p">Cao nhất</th><th class="p">Thấp nhất</th><th class="p">Từ 8</th><th class="p">Dưới 5</th></tr></thead><tbody>${trong.map(l => { const a = ds.filter(x => x.l === l).map(x => x.r.total); return a.length ? `<tr><td>${l}</td><td class="p">${a.length}</td><td class="p d">${so(tb(a), 2)}</td><td class="p">${so(Math.max(...a))}</td><td class="p">${so(Math.min(...a))}</td><td class="p">${phanTram(a.filter(x => x >= 8).length / a.length)}</td><td class="p">${phanTram(a.filter(x => x < 5).length / a.length)}</td></tr>` : ''; }).join('')}</tbody></table></div></section>` : ''}
+  <section><div class="tk-dau"><h3>Kết quả từng câu</h3><div class="hang kd" role="group" aria-label="Lọc theo phần">${[['', 'Cả bài'], ...TEN_P.map((t, i) => [String(i), t])].map(([v, t]) => `<button type="button" data-phan="${v}" aria-pressed="${v === tk.phan}">${t}</button>`).join('')}</div></div>
+  <p class="ghi">${kqc.gop ? (tk.ma ? '' : 'Các mã đề có cùng câu hỏi nên đã được gộp lại. ') : mas.length > 1 && !tk.ma ? 'Chưa có bảng ghép câu giữa các mã đề này, nên mỗi câu tính riêng theo mã đề. ' : ''}<span class="kd">Bấm vào một câu để xem em nào làm sai.</span>${MON[k].de[2].dang === 'Tự luận' ? ' Câu tự luận chưa đạt điểm tối đa được tính là sai.' : ''}${kqc.bo_qua.length ? ` Không tính ${kqc.bo_qua.length} bài vì mục "Câu cần xem lại" chưa khớp với điểm: ${kqc.bo_qua.slice(0, 5).map(x => esc(x.t)).join(', ')}${kqc.bo_qua.length > 5 ? '…' : ''}.` : ''}</p>
+  <div class="tk-ct" id="ct-cau" role="status" hidden></div>
+  <div class="tk-doi"><div><h4>Sai nhiều nhất</h4><ol class="tk-cau">${kho.slice(0, 10).map(c => dongCau(c, true)).join('') || '<li>Không có câu nào sai.</li>'}</ol></div><div><h4>Đúng nhiều nhất</h4>${tron.length > 10 ? `<p class="tk-tron"><b>${tron.length} câu, ý</b> được tất cả các em làm đúng. Dưới đây là 10 câu đầu.</p>` : ''}<ol class="tk-cau">${de2.slice(0, 10).map(c => dongCau(c, false)).join('')}</ol></div></div>
+  <h4>Tất cả các câu</h4><p class="ghi">Số trong ô là tỉ lệ làm sai. Ô càng đậm thì càng nhiều em sai.</p>${(kqc.gop || tk.ma || mas.length < 2 ? [''] : mas).map(ma => TEN_P.map((t, p) => tk.phan === '' || +tk.phan === p ? `<div class="tk-luoi"><span>${ma ? 'Mã ' + esc(ma) + '<br>' : ''}${t}</span><div>${kqc.cau.filter(c => c.p === p && c.ma === (kqc.gop ? '' : ma || c.ma)).sort((a, b) => a.stt - b.stt).map(c => { const v = 1 - c.tl; return `<button type="button" data-cau="${esc(c.id)}" title="${esc(tenCau(c))}: ${c.sai.length}/${c.n} em sai" style="background:rgba(191,23,34,${v ? .1 + v * .9 : 0});color:${v > .5 ? '#fff' : '#16294a'}"><b>${tk.ma && kqc.gop ? c.o[tk.ma] : c.goc}</b>${phanTram(v)}</button>`; }).join('')}</div></div>` : '').join('')).join('')}${kqc.gop && !tk.ma ? '<p class="ghi">Số câu theo thứ tự của mã đề φ.</p>' : ''}</section></div>`;
+  const nd = $('gv-nd'), giu = f => { const y = scrollY; f(); theTK(); scrollTo({ top:y, behavior:'instant' }); };
+  $('t-pv').onchange = e => { tk.pham = e.target.value; tk.ma = ''; theTK(); }; $('t-ki').onchange = e => { tk.ki = e.target.value; tk.ma = ''; theTK(); }; $('t-ma').onchange = e => { tk.ma = e.target.value; theTK(); };
+  nd.querySelectorAll('[data-buoc]').forEach(b => b.onclick = () => giu(() => tk.buoc = +b.dataset.buoc)); nd.querySelectorAll('[data-phan]').forEach(b => b.onclick = () => giu(() => tk.phan = b.dataset.phan));
+  const ds2 = a => [...a].sort((x, y) => x.l.localeCompare(y.l, 'vi', { numeric:true }) || x.r.total - y.r.total).map(x => `<li>${esc(x.t)} <small>${x.l}, ${so(x.r.total)} điểm</small></li>`).join('');
+  nd.querySelectorAll('.cot[tabindex]').forEach(g => { const mo = () => { const c = pho.cot[+g.dataset.cot], o = $('ct-pho'); o.hidden = false; o.innerHTML = `<b>${pho.ten(c)} điểm: ${c.ds.length} em</b><ul>${ds2(c.ds)}</ul>`; nd.querySelectorAll('.cot.chon2').forEach(z => z.classList.remove('chon2')); g.classList.add('chon2'); }; g.onclick = mo; g.onkeydown = e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); mo(); } }; });
+  nd.querySelectorAll('[data-cau]').forEach(b => b.onclick = () => { const c = kqc.cau.find(x => x.id === b.dataset.cau), o = $('ct-cau'); o.hidden = false; o.innerHTML = `<b>${esc(tenCau(c))}</b><p class="ghi">${esc(viTri(c))}</p>${c.sai.length ? `<p>${c.sai.length} trong ${c.n} em làm sai${c.sai.some(x => x.phan < 1) ? ' hoặc chưa trọn điểm' : ''}:</p><ul>${ds2(c.sai)}</ul>` : `<p>Cả ${c.n} em đều làm đúng.</p>`}`; o.scrollIntoView({ block:'nearest', behavior:matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth' }); });
+  $('t-in').onclick = () => { document.title = 'Thống kê ' + tieuDe; print(); document.title = TEN_TRANG; };
+  $('t-csv').onclick = () => { const o = v => `"${String(v).replace(/"/g, '""')}"`, h = [[`Thống kê ${tieuDe}`], [], ['Số bài', n], ['Trung bình', so(m, 2)], ['Trung vị', so(tv, 2)], ['Độ lệch chuẩn', so(dl, 2)], ['Cao nhất', so(d[n - 1])], ['Thấp nhất', so(d[0])], [], ['Phổ điểm', 'Số em'], ...pho.cot.map(c => [pho.ten(c), c.ds.length]), [], ['Phần', 'Câu', 'Nội dung', 'Vị trí', 'Số em làm', 'Số em sai', 'Tỉ lệ sai', 'Học sinh làm sai'], ...[...kqc.cau].sort((a, b) => a.tl - b.tl || a.stt - b.stt).map(c => [TEN_P[c.p], c.goc, c.ten, viTri(c), c.n, c.sai.length, phanTram(1 - c.tl), c.sai.map(x => `${x.t} (${x.l})`).join('; ')])]; taiVe(`thong-ke_${boDau(tk.pham)}_${tk.ki}${tk.ma ? '_' + boDau(tk.ma) : ''}.csv`, '\ufeff' + h.map(r => r.map(o).join(';')).join('\r\n'), 'text/csv'); };
+}
+const TEN_TRANG = document.title;
 const napPdfLib = () => window.PDFLib ? Promise.resolve(PDFLib) : new Promise((ok, no) => { const x = document.createElement('script'); x.src = 'https://cdnjs.cloudflare.com/ajax/libs/pdf-lib/1.17.1/pdf-lib.min.js'; x.onload = () => ok(PDFLib); x.onerror = () => no(new Error('Không tải được bộ cắt PDF. Kiểm tra kết nối mạng.')); document.head.append(x); });
 // Đóng gói ZIP không nén (dữ liệu đã mã hóa nên nén không giảm dung lượng)
 function taoZip(tep) {
